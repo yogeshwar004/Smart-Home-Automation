@@ -1,0 +1,58 @@
+# Node.js dependencies
+node_modules/
+
+# npm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Optional npm cache directory
+.npm
+
+# Debug directories
+.vscode/
+.idea/
+
+# Mac files
+.DS_Store
+
+# Windows files
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Arduino files
+*.ino.cpp
+*.ino.hex
+*.ino.bin
+*.log
+*.cache
+*.bak
+*.tmp
+
+# Build output / scratch files
+build/
+lib/
+
+# Python caches if any
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# OS generated files
+*.swp
+*~
+
+# Misc
+.DS_Store
